@@ -1,0 +1,8 @@
+Crear un bucket de S3 y los siguientes prefijos:
+	data/output
+	data/train
+	data/validation
+Copiar el archivo:
+	data/adult_data_processed_train.csv al bucket en el prefijo data/train
+	data/adult_data_processed_validation.csv al bucket en el prefijo data/validation
+Copiar el notebook y ejecutarlo
